@@ -4,7 +4,7 @@ As this project matures, I will be adding content to this wiki.
 
 ***
 **Roster Window**  
-![](http://i.imgur.com/uu3LxG7.png)
+![](http://i.imgur.com/mOW4RHQ.png)
 
 The Roster window is accessible from the toolbar in the Space CenterIt provides you a means to edit your kerbals.   Things like stupidity, courage, gender, profession and even their name can be altered, depending on your settings.  
 
